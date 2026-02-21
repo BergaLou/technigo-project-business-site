@@ -20,4 +20,4 @@ Design & Planning: I started by visualizing the design in my head and experiment
 \*Animations:\* I’d like to implement subtle scroll and hover animations to further enhance the premium feel of the site.
 
 **View it live**
-[INSERT YOUR LINK HERE, E.G., GITHUB PAGES LINK]
+https://beansbrews.netlify.app/
