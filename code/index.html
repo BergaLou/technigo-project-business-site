@@ -2,16 +2,170 @@
 <html>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Business Site</title>
-    <!-- Don't forget to link the CSS file here! -->
+     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beans Co.</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <h1>Business name 🌻</h1>
+    
+<!--banner-->
+<header class="site-header">
+  <div class="logo">
+    <h1>Beans <span class="co-text">Co.</span></h1>
+     <img src="./assets/coffee-beans.png" alt="Coffee Mug Logo" class="top-logo">
+  </div>
+ 
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+      <li class="cart-item">
+        <a href="#cart">
+          <span class="cart-icon"><img src="assets/kundkorg.png" alt="Varukorg"></span>
+          <span class="cart-count">0</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
 
-    <!-- Video or image as a header is cool :) -->
 
-    <!-- Signup form -->
+<main>
+<section class="hero-section">
+    <div class="logo-row">
+      <img src="./assets/coffee-cuppo.png" alt="Leaf Logo" class="leaf-logo">
+    </div>
+
+<!--start information-->
+  <h1 class="super-title">Premium Coffee Beans</h1>
+    <div class="toll">Ethically sourced, expertly roasted. Experience the perfect cup with our hand-picked selection of the world's finest beans.</div>
+
+  <div class="button-row">
+    <button class="btn-green">Shop Collection</button>
+    <button class="btn-hover-green">Learn More</button>
+  </div>
+</section>
+
+<section class="collection-section">
+<div class="logo-row">
+  <img src="./assets/nature.png" alt="between-logo" class="between-logo">
+</div>
+
+  <div class="medium-title">
+    <p>Our <span class="Collection-text">Collection</span></p>
+  </div>
+
+  <div class="toll-2">
+    Discover the perfect beans for your taste. Each variety is carefully
+    selected and roasted to perfection.
+  </div>
+
+  <div class="bildrad">
+    <div class="bildkort">
+      <div class="img-container">
+      <img src="assets/arabica.jpg" alt="liberica"></div>
+      <h3>Exotic Liberica</h3>
+      <p>Unique floral aroma with a fruity undertone. A rare delight.</p>
+      <div class="price-and-cart">
+      <div class="price"><h2>$26.99</h2></div>
+      <button class="btn-cart" aria-label="Add Exotic Liberica to cart">
+      <img src="assets/kundkorg.png" alt="">
+      <span class="cart">Add to Cart</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="bildkort">
+    <div class="img-container">
+    <img src="assets/robusta.jpg" alt="robusta"></div>
+    <h3>Bold Robusta</h3>
+    <p>Strong, earthy flavor with a full body. Ideal for those who love.</p>
+    <div class="price-and-cart">
+      <div class="price"><h2>$22.99</h2></div>
+      <button class="btn-cart" aria-label="Add Bold Robusta to cart">
+      <img src="assets/kundkorg.png" alt="">
+      <span class="cart">Add to Cart</span>
+    </button>
+  </div>
+  </div>
+
+    <div class="bildkort">
+      <div class="img-container">
+      <img src="assets/espresso.jpg" alt="arabica"></div>
+      <h3>Premium Arabica</h3>
+      <p>Smooth, sweet notes with hints of chocolate and caramel.</p>
+    
+      <div class="price-and-cart">
+        <div class="price"><h2>$24.99</h2></div>
+        <button class="btn-cart" aria-label="Add Premium Arabica to cart">
+        <img src="assets/kundkorg.png" alt="">
+        <span class="cart">Add to Cart</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class ="prenumerera-signup">
+  <div class="prenumerera-content">
+    <h2>Join <span>Beans Co.</span></h2>
+    <p>Subscribe to our newsletter and get 10% off your first coffee subscription.</p>
+    <p>Choose how often you want freshly roasted coffee delivered to your door.</p>
+      
+        <form action ="https://httpbin.org/anything" method="POST" class="subscribe-form">
+          <input type="email" name="user-email" placeholder="Enter your email address" required>
+
+          <select name="howoften" class="frequency-select">
+            <option value="every">Weekly</option>
+            <option value="biweekly">Every other week</option>
+            <option value="monthly">Monthly</option>
+          </select>
+      
+          <button type="submit" class="btn-green">Subscribe</button>
+      
+          <div class="terms-container">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the roasted terms</label>
+          </div>
+          
+        </form>
+  </div>
+</section>
+
+<section class="perfection">
+  <div class="perfect-coffee">
+  <p>The Art of <span class="the-art">Perfect Coffee</span></p>
+  </div>
+  <div class="toll-3">
+  From seed to cup, we obsess over every detail to bring you coffee that tells a story with every sip.
+  </div>
+  <div class="bildrad">
+    <div class="bildkort-2">
+      <img src="assets/planet-earth (1).png" alt="coffee-farmer">
+      <h2>Sustainably Sourced</h2>
+      <p>We work directly with farmers who practice sustainable agriculture, ensuring quality and environmental responsibility.</p>
+    </div>
+  
+    <div class="bildkort-2">
+      <img src="assets/coffee-bag.png" alt="coffee">
+      <h2>Expert Roasting</h2>
+      <p>Our master roasters bring out the unique characteristics of each bean with precision and care.</p>
+    </div>
+  
+    <div class="bildkort-2">
+      <img src="assets/trade.png" alt="trade">
+      <h2>Ethically Traded</h2>
+      <p>Fair prices for farmers, exceptional quality for you. Every purchase supports coffee-growing communities.</p>
+    </div>
+  </div>
+</section>
+</main>
+<!--footer-->
+<footer>
+  <img src="assets/coffee-beans.png" alt="beans" width="50">
+  <p>© 2025 Bean Co. All rights reserved. Crafted with ❤️ and ☕</p>
+</footer>
 
   </body>
 </html>

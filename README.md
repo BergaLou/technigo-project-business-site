@@ -1,10 +1,23 @@
-# Business Site
+Business Site - Beans Co. ☕️
 
-Replace this readme with your own information about the project. You can include things like:
+**Description**
+This is a responsive landing page for a coffee subscription service. The project was inspired by my partner's coffee subscriptions, but I wanted to build it with my own creative twist. The main focus has been on creating a luxurious, dark aesthetic that feels premium and works seamlessly on both mobile and desktop devices.
 
-- Brief description of the assignment
-- How you approached the task, what tools and techniques you used, and how you planned it
-- If you had more time, what would be next?
+**My Approach**
+Design & Planning: I started by visualizing the design in my head and experimenting directly on the screen. My workflow was a bit unconventional; I worked on HTML and CSS simultaneously to ensure they cooperated perfectly from start to finish.
 
-## View it live
-Every project should be deployed somewhere. Be sure to include the link to the deployed project so that the viewer can click around and see what it's all about.
+\*Techniques:\* Flexbox: I used Flexbox extensively to achieve the layout I wanted, especially for the navigation and the product grid.
+
+\*Media Queries:\* Since most people use mobile devices today, I put a lot of effort into Media Queries to guarantee the site is fully responsive and user-friendly on all screen sizes.
+
+\*Problem Solving:\* This project involved a lot of trial and error. I faced countless challenges and bugs, but I refused to give up until everything looked and functioned exactly the way I envisioned.
+
+**Future Improvements (If I had more time)**
+\*JavaScript:\* I would love to add functionality to the "Add to cart" buttons so that the shopping cart counter updates in real-time.
+
+\*Expanded Content:\* I would add more pages, such as an "About Our Beans" section and a contact page.
+
+\*Animations:\* I’d like to implement subtle scroll and hover animations to further enhance the premium feel of the site.
+
+**View it live**
+[INSERT YOUR LINK HERE, E.G., GITHUB PAGES LINK]
